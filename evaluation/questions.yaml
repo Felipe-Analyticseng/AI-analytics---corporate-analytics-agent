@@ -1,0 +1,36 @@
+questions:
+  - id: q01
+    question: "Qual estado teve maior receita?"
+    expected_intent: "sales_by_state"
+    expected_sources:
+      - "03_gold_tables_dictionary.md"
+      - "05_kpi_interpretation_guide.md"
+
+  - id: q02
+    question: "Qual categoria teve melhor desempenho?"
+    expected_intent: "sales_by_category"
+    expected_sources:
+      - "03_gold_tables_dictionary.md"
+      - "05_kpi_interpretation_guide.md"
+
+  - id: q03
+    question: "Como foi a evolução mensal da receita?"
+    expected_intent: "monthly_revenue"
+    expected_sources:
+      - "03_gold_tables_dictionary.md"
+      - "05_kpi_interpretation_guide.md"
+
+  - id: q04
+    question: "Quais clientes geraram mais receita?"
+    expected_intent: "customer_revenue"
+    expected_sources:
+      - "03_gold_tables_dictionary.md"
+      - "05_kpi_interpretation_guide.md"
+
+  - id: q05
+    question: "Faça um resumo executivo da camada Gold."
+    expected_intent: "executive_summary"
+    expected_sources:
+      - "06_agent_response_guidelines.md"
+      - "03_gold_tables_dictionary.md"
+      - "04_business_rules.md"
